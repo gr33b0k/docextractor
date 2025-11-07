@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <style>
+    :root{
+      --bg:#FFFFFF;
+      --accent:#5c80f7;
+      --ink:#5c80f7;
+    }
+    .ink{stroke:var(--ink);}
+    .fill-bg{fill:var(--bg);}
+    .accent{fill:var(--accent); stroke:var(--accent);}
+    .thin{stroke-width:8; stroke-linecap:round; stroke-linejoin:round;}
+  </style>
+
+  <g transform="translate(150,-5) scale(1)">
+    <path d="M232.1,74.9c0.3-6.1,5.3-11,11.3-11.3l93.2-4c0.5-0.1,0.5-0.7,0-0.8l-93.4-4
+             c-6.1-0.3-11-5.1-11.3-11.2l-3.7-43.3c-0.1-0.5-0.7-0.5-0.8,0l-3.8,43.9
+             c-0.4,5.9-5,10.7-10.9,11.1l-27.1,3.4c-0.5,0.1-0.5,0.7,0,0.8l26.8,3.4
+             c6,0.5,10.7,5.3,11,11.3l3.9,87.1c0.1,0.5,0.7,0.5,0.8,0L232.1,74.9z"
+          fill="#5c80f7"/>
+  </g>
+
+<path class="fill-bg ink thin" fill-rule="evenodd"
+      d="M80 108
+         a44 44 0 0 1 44 -44
+         h196
+         v48
+         a44 44 0 0 0 44 44
+         h48
+         v228
+         a44 44 0 0 1 -44 44
+         H124
+         a44 44 0 0 1 -44 -44
+         Z"/>
+
+
+  <g class="ink thin" opacity="0.25">
+    <line x1="124" y1="200" x2="352" y2="200"/>
+    <line x1="124" y1="236" x2="328" y2="236"/>
+    <line x1="124" y1="272" x2="340" y2="272"/>
+    <line x1="124" y1="308" x2="300" y2="308"/>
+  </g>
+
+  <g class="ink thin">
+    <polyline fill="none"
+      points="140,380  200,330  250,360  310,300  360,340  434,290"/>
+    <line x1="200" y1="330" x2="170" y2="290"/>
+    <line x1="310" y1="300" x2="280" y2="255"/>
+    <line x1="360" y1="340" x2="410" y2="360"/>
+    <circle cx="140" cy="380" r="12" class="accent"/>
+    <circle cx="200" cy="330" r="12" class="accent"/>
+    <circle cx="250" cy="360" r="12" class="accent"/>
+    <circle cx="310" cy="300" r="12" class="accent"/>
+    <circle cx="360" cy="340" r="12" class="accent"/>
+    <circle cx="435" cy="290" r="12" class="accent"/>
+    <circle cx="170" cy="290" r="10"  class="accent"/>
+    <circle cx="280" cy="255" r="10"  class="accent"/>
+    <circle cx="410" cy="360" r="10"  class="accent"/>
+  </g>
+</svg>

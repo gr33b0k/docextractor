@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Извлечение данных из документов</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <div id="loading-spinner" class="loading-spinner hidden">
+      <div class="progress">
+        <div class="spinner">
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+        </div>
+        <div id="progress-container">
+          <div id="progress-bar"></div>
+        </div>
+        <p id="progress-text">Ожидание операции</p>
+      </div>
+    </div>
+    <header class="header">
+      <div class="header-decoration"></div>
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__logo">
+            <img src="/static/assets/logo.svg" alt="Логотип" />
+            <span class="logo-text"
+              >Извлечение<br />данных из<br />
+              документов</span
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main-content">
+      <div class="container">
+        <div class="main-content__inner">
+          <div class="page-content active">
+            <h2 class="page-title">Загрузка файлов</h2>
+            <form
+              action="127.0.0.1:8101/extract-text/"
+              method="post"
+              enctype="multipart/form-data"
+              class="documents-upload"
+            >
+              <div class="upload-file-wrapper">
+                <input
+                  name="file"
+                  id="default-file-input"
+                  type="file"
+                  multiple
+                />
+                <div class="wrapper__inner">
+                  <img
+                    src="/static/assets/uploadFile.svg"
+                    alt=""
+                    class="upload-icon"
+                  />
+                  <div class="browse-file">
+                    <span>Перетащите файлы сюда</span>
+                    <span>
+                      или
+                      <button class="browse">загрузите с устройства</button>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="uploaded-files"></div>
+              <button type="submit" class="next-page" id="processButton">
+                Обработать
+              </button>
+            </form>
+          </div>
+          <div class="page-content" id="save-files-page">
+            <h2 class="page-title">Сохранение файлов</h2>
+            <button class="prev-page" id="back-to-data">
+              Извлеченная информация
+            </button>
+            <button type="button" class="home-page">На главную</button>
+            <div class="download-files__container">
+              <div class="download-files__inner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/static/js/constants.js"></script>
+    <script type="module" src="/static/js/main.js"></script>
+  </body>
+</html>
